@@ -59,7 +59,8 @@ Raw CSV files  →  Power Query (clean & transform)  →  Power Pivot (star sche
 
 ## 🧹 Stage 1 — Data Cleaning (Power Query)
 
-The full M code of every query is in [`power_query_applied_steps.txt`]-Applied steps for products sheet:
+The full M code of every query is in [`power_query_applied_steps.txt`]-
+Applied steps for products sheet:
 
 let
     Source = Csv.Document(File.Contents("C:\Users\remon_ghaly\Desktop\SS\data data data\power query\Products.csv"),[Delimiter=",", Columns=4, Encoding=1252, QuoteStyle=QuoteStyle.None]),
